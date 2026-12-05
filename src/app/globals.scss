@@ -222,14 +222,6 @@
     @apply transition-all duration-200 hover:shadow-lg hover:-translate-y-0.5;
   }
 
-  .text-gradient {
-    @apply bg-clip-text text-transparent bg-gradient-to-r from-slate-900 to-slate-600;
-  }
-
-  .dark .text-gradient {
-    @apply from-slate-50 to-slate-400;
-  }
-
   .resume-paper {
     width: var(--spacing-a4-width);
     height: var(--spacing-a4-height);

@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "side-tab",
+        "value": "*",
+        "files": [
+          "src/app/globals.scss"
+        ],
+        "createdAt": "2026-12-05T07:13:21.660Z",
+        "reason": "user confirmed: keep the blog blockquote left border"
+      }
+    ]
+  }
+}
