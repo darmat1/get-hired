@@ -81,8 +81,10 @@ export default async function RootLayout({
   const locale = (headerLocale || cookieLocale || "en") as Language;
 
   return (
-    <html lang={locale} suppressHydrationWarning>
+    // translate="no": browser auto-translate rewrites text nodes and crashes React (insertBefore).
+    <html lang={locale} translate="no" suppressHydrationWarning>
       <head>
+        <meta name="google" content="notranslate" />
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
       <body

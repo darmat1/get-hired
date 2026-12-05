@@ -100,6 +100,12 @@ export function LanguageProvider({
   );
 }
 
+// For pages Next may render without the root layout (404 on a bogus server action).
+export function EnsureLanguageProvider({ children }: { children: ReactNode }) {
+  if (useContext(LanguageContext)) return <>{children}</>;
+  return <LanguageProvider initialLanguage="en">{children}</LanguageProvider>;
+}
+
 export function useTranslation() {
   const context = useContext(LanguageContext);
   if (context === undefined) {

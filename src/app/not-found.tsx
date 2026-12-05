@@ -2,10 +2,18 @@
 
 import Link from "next/link";
 import { Header } from "@/components/layout/header";
-import { useTranslation } from "@/lib/translations";
+import { EnsureLanguageProvider, useTranslation } from "@/lib/translations";
 import { ArrowLeft, Home } from "lucide-react";
 
 export default function NotFound() {
+  return (
+    <EnsureLanguageProvider>
+      <NotFoundContent />
+    </EnsureLanguageProvider>
+  );
+}
+
+function NotFoundContent() {
   const { t } = useTranslation();
 
   return (
